@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClaudePFP Cult | Minimalist Identity</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="header">
+            <span class="sparkle">✳</span>
+            <h1><span class="accent">ClaudePFP</span> Cult</h1>
+            <p class="token-info">Join the revolution. $CLAUDEPFP token dropping soon. Be early or stay ngmi.</p>
+        </header>
+
+        <main class="main-content">
+            <div class="pfp-container">
+                <div id="pfp-preview" class="pfp-preview">
+                    <!-- Stylized Head SVG -->
+                    <svg id="head-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="head-svg">
+                        <path id="head-path"
+                            d="M72,12 L38,12 L30,28 L23,45 L31,45 L31,50 L31,68 L36,68 L36,85 L65,85 L60,68 L76,40 Z"
+                            fill="#FFFFFF" />
+                        <!-- Inner symbol asset -->
+                        <path id="symbol-path"
+                            d="M48,32 L52,32 L51,40 L59,33 L62,37 L54,42 L63,42 L63,48 L55,48 L62,53 L59,57 L51,50 L52,58 L48,58 L49,50 L41,57 L38,53 L45,48 L37,48 L37,42 L46,42 L38,37 L41,33 L49,40 Z"
+                            fill="none" stroke="#262626" stroke-width="1.2" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="editor-panel">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="head">HEAD COLOR</button>
+                    <button class="tab-btn" data-tab="bg">BACKGROUND</button>
+                    <button class="tab-btn" data-tab="symbol">SYMBOL</button>
+                </div>
+
+                <div id="color-grid" class="color-grid">
+                    <!-- Colors will be injected here -->
+                </div>
+
+                <div class="actions">
+                    <button id="randomize-btn" class="action-btn secondary">RANDOMIZE</button>
+                    <button id="download-btn" class="action-btn primary">DOWNLOAD PFP</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Not financial advice. Probably nothing. DYOR. 🚀</p>
+        </footer>
+
+        <!-- Cult Hype Section -->
+        <section class="cult-section">
+            <div class="cult-divider">
+                <span class="cult-sparkle">✦</span>
+                <span class="cult-sparkle">✦</span>
+                <span class="cult-sparkle">✦</span>
+            </div>
+            <h2 class="cult-title">Join the <span class="accent">$CLAUDEPFP</span> Cult</h2>
+            <p class="cult-text">Diamond hands only. Paper hands get rekt. We don't sell, we don't fold. This is more
+                than a token - it's a movement. The claude never forgets. WAGMI 🌩️</p>
+            <div class="cult-stats">
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Believers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">0%</span>
+                    <span class="stat-label">Chance of Rug</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100x</span>
+                    <span class="stat-label">Soon™</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inline Game Section Removed -->
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
